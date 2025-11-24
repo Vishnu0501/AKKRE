@@ -1,0 +1,14 @@
+Title: AI-Assisted Detection of Diabetic Retinopathy  
+Journal: Ophthalmology Today
+
+Abstract:
+Deep learning techniques have improved diagnostic screening of diabetic 
+retinopathy (DR). We trained a convolutional neural network on 120,000 retinal 
+images to automatically classify DR severity.
+
+The AI model achieved 94.1% sensitivity and 92.7% specificity for detecting 
+referable DR. Performance was comparable to certified ophthalmologists in a 
+prospective clinical validation cohort.
+
+AI-assisted screening may improve early detection of DR, particularly in 
+resource-limited settings with limited access to specialists.

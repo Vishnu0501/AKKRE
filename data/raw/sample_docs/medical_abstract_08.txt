@@ -1,0 +1,16 @@
+Patient: F, 28 yrs  
+Condition: Migraine with Aura  
+
+Subjective:
+Reports pulsating headache lasting 6–8 hours, accompanied by nausea and visual 
+aura. Triggered by extended screen time.
+
+Objective:
+Neuro exam normal. No motor deficits. Photophobia present.
+
+Assessment:
+Migraine with aura, moderate frequency.
+
+Plan:
+Prescribe triptan as needed. Advise screen breaks every 45 minutes. Consider 
+preventive therapy if frequency increases.

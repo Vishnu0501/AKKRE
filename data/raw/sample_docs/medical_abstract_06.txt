@@ -1,0 +1,19 @@
+Patient: M, 56 yrs  
+Condition: Type 2 Diabetes Mellitus  
+
+Subjective:
+Reports increased thirst, fatigue, and mild blurred vision. No recent episodes 
+of hypoglycemia. Diet adherence: moderate.
+
+Objective:
+Fasting glucose: 168 mg/dL  
+HbA1c: 8.9%  
+BP: 136/84  
+Weight: 82 kg
+
+Assessment:
+Poor glycemic control. No signs of neuropathy or retinopathy.
+
+Plan:
+Increase metformin dose to 1000 mg BID. Recommend lifestyle modification with 
+daily walking and dietary counseling. Recheck HbA1c in 3 months.

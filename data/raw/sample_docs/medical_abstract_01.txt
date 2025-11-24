@@ -1,0 +1,16 @@
+Title: Effects of Intermittent Fasting on Insulin Resistance  
+Journal: Journal of Clinical Nutrition
+
+Abstract:
+Intermittent fasting (IF) has gained attention as a potential dietary intervention 
+for improving metabolic health. In this randomized controlled trial involving 220 
+participants with prediabetes, we compared an 8-hour feeding window IF schedule 
+with a standard calorie-restriction diet.
+
+After 12 weeks, the IF group demonstrated a 19% improvement in HOMA-IR scores 
+compared to 11% in the control group. Significant reductions in fasting glucose, 
+serum triglycerides, and waist circumference were observed. No serious adverse 
+events were reported.
+
+These findings suggest that intermittent fasting may serve as a safe and effective 
+strategy for improving insulin sensitivity in prediabetic adults.

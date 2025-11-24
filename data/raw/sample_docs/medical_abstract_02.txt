@@ -1,0 +1,14 @@
+Title: A Novel mRNA Vaccine Target for Broad Coronavirus Protection  
+Journal: International Journal of Infectious Diseases
+
+Abstract:
+The rapid evolution of novel coronavirus variants emphasizes the need for vaccines 
+providing broad and durable immunity. This study identifies a conserved epitope 
+on the SARS-CoV-2 nucleocapsid protein suitable for mRNA vaccine development.
+
+In vivo mouse trials demonstrated strong T-cell mediated immune responses and 
+cross-neutralization of Alpha, Delta, and Omicron variants. The vaccine remained 
+stable at 4°C for 18 days, improving storage feasibility.
+
+Results indicate that nucleocapsid-based mRNA vaccines may complement existing 
+spike-based formulations in future pandemic preparedness.

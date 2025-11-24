@@ -1,0 +1,12 @@
+Title: WHO – Hand Hygiene Guidelines
+
+Hand hygiene is the most effective method for preventing healthcare-associated 
+infections. WHO recommends:
+
+1. Wash hands before touching a patient.  
+2. Wash after body fluid exposure.  
+3. Wash after touching a patient.  
+4. Wash after contact with patient surroundings.  
+5. Use alcohol-based hand rub when hands are not visibly soiled.  
+
+Proper hand hygiene can reduce the spread of antimicrobial-resistant organisms.

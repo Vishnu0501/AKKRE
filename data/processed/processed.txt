@@ -1,0 +1,158 @@
+Title: Effects of Intermittent Fasting on Insulin Resistance  
+Journal: Journal of Clinical Nutrition
+
+Abstract:
+Intermittent fasting (IF) has gained attention as a potential dietary intervention 
+for improving metabolic health. In this randomized controlled trial involving 220 
+participants with prediabetes, we compared an 8-hour feeding window IF schedule 
+with a standard calorie-restriction diet.
+---
+After 12 weeks, the IF group demonstrated a 19% improvement in HOMA-IR scores 
+compared to 11% in the control group. Significant reductions in fasting glucose, 
+serum triglycerides, and waist circumference were observed. No serious adverse 
+events were reported.
+
+These findings suggest that intermittent fasting may serve as a safe and effective 
+strategy for improving insulin sensitivity in prediabetic adults.
+---
+Title: A Novel mRNA Vaccine Target for Broad Coronavirus Protection  
+Journal: International Journal of Infectious Diseases
+
+Abstract:
+The rapid evolution of novel coronavirus variants emphasizes the need for vaccines 
+providing broad and durable immunity. This study identifies a conserved epitope 
+on the SARS-CoV-2 nucleocapsid protein suitable for mRNA vaccine development.
+---
+In vivo mouse trials demonstrated strong T-cell mediated immune responses and 
+cross-neutralization of Alpha, Delta, and Omicron variants. The vaccine remained 
+stable at 4°C for 18 days, improving storage feasibility.
+
+Results indicate that nucleocapsid-based mRNA vaccines may complement existing 
+spike-based formulations in future pandemic preparedness.
+---
+Title: AI-Assisted Detection of Diabetic Retinopathy  
+Journal: Ophthalmology Today
+
+Abstract:
+Deep learning techniques have improved diagnostic screening of diabetic 
+retinopathy (DR). We trained a convolutional neural network on 120,000 retinal 
+images to automatically classify DR severity.
+
+The AI model achieved 94.1% sensitivity and 92.7% specificity for detecting 
+referable DR. Performance was comparable to certified ophthalmologists in a 
+prospective clinical validation cohort.
+---
+AI-assisted screening may improve early detection of DR, particularly in 
+resource-limited settings with limited access to specialists.
+---
+Title: The Impact of Sleep Deprivation on Cognitive Reaction Time  
+Journal: NeuroHealth Research
+
+Abstract:
+Sleep deprivation is associated with impaired neurocognitive performance.  
+In this crossover study, 32 participants underwent cognitive reaction time testing 
+after normal sleep and after 24 hours of wakefulness.
+---
+Mean reaction times increased by 32%, with the greatest impairments observed in 
+tasks requiring sustained attention. EEG signals showed reduced theta-wave 
+synchronization correlated with cognitive slowing.
+
+Findings support the importance of adequate sleep for tasks requiring mental focus 
+and rapid responses.
+---
+Title: Gut Microbiome Diversity in Patients with Chronic Kidney Disease  
+Journal: Renal Biology International
+
+Abstract:
+Alterations in gut microbiota composition may contribute to the progression of 
+chronic kidney disease (CKD). We analyzed stool samples from 150 CKD patients and 
+80 healthy controls.
+---
+CKD patients exhibited significantly reduced microbial diversity and increased 
+levels of uremic toxin-producing bacteria. Supplementation with synbiotics for 
+8 weeks improved microbial balance and reduced serum urea concentration by 9%.
+
+Modulating the gut microbiome may represent a supportive therapy for CKD patients.
+---
+Patient: M, 56 yrs  
+Condition: Type 2 Diabetes Mellitus  
+
+Subjective:
+Reports increased thirst, fatigue, and mild blurred vision. No recent episodes 
+of hypoglycemia. Diet adherence: moderate.
+
+Objective:
+Fasting glucose: 168 mg/dL  
+HbA1c: 8.9%  
+BP: 136/84  
+Weight: 82 kg
+
+Assessment:
+Poor glycemic control. No signs of neuropathy or retinopathy.
+---
+Plan:
+Increase metformin dose to 1000 mg BID. Recommend lifestyle modification with 
+daily walking and dietary counseling. Recheck HbA1c in 3 months.
+---
+Patient: F, 72 yrs  
+Condition: Heart Failure with Reduced Ejection Fraction  
+
+Subjective:
+Shortness of breath during exertion. Occasional ankle swelling. Sleep 
+disturbances due to orthopnea.
+
+Objective:
+BP: 118/72  
+Pulse: 92  
+Ejection fraction (echo): 32%  
+Mild peripheral edema
+
+Assessment:
+Stable chronic HFrEF, NYHA Class II.
+
+Plan:
+Continue beta-blocker and ACE inhibitor. Begin low-sodium diet. Monitor daily 
+weights. Follow up in 4 weeks.
+---
+Patient: F, 28 yrs  
+Condition: Migraine with Aura  
+
+Subjective:
+Reports pulsating headache lasting 6–8 hours, accompanied by nausea and visual 
+aura. Triggered by extended screen time.
+
+Objective:
+Neuro exam normal. No motor deficits. Photophobia present.
+
+Assessment:
+Migraine with aura, moderate frequency.
+
+Plan:
+Prescribe triptan as needed. Advise screen breaks every 45 minutes. Consider 
+preventive therapy if frequency increases.
+---
+Title: WHO – Hand Hygiene Guidelines
+
+Hand hygiene is the most effective method for preventing healthcare-associated 
+infections. WHO recommends:
+
+1. Wash hands before touching a patient.  
+2. Wash after body fluid exposure.  
+3. Wash after touching a patient.  
+4. Wash after contact with patient surroundings.  
+5. Use alcohol-based hand rub when hands are not visibly soiled.  
+
+Proper hand hygiene can reduce the spread of antimicrobial-resistant organisms.
+---
+Title: CDC – Fever Management in Children
+
+Fever alone is not harmful but indicates underlying infection. Management steps:
+
+1. Encourage hydration.  
+2. Use acetaminophen or ibuprofen for discomfort.  
+3. Avoid aspirin in children due to risk of Reye's syndrome.  
+4. Seek urgent care if fever persists beyond 72 hours or if the child shows 
+   signs of dehydration, rash, stiff neck, or breathing difficulty.  
+
+Parents should monitor activity level and alertness rather than temperature alone.
+---

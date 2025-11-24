@@ -1,0 +1,14 @@
+Title: The Impact of Sleep Deprivation on Cognitive Reaction Time  
+Journal: NeuroHealth Research
+
+Abstract:
+Sleep deprivation is associated with impaired neurocognitive performance.  
+In this crossover study, 32 participants underwent cognitive reaction time testing 
+after normal sleep and after 24 hours of wakefulness.
+
+Mean reaction times increased by 32%, with the greatest impairments observed in 
+tasks requiring sustained attention. EEG signals showed reduced theta-wave 
+synchronization correlated with cognitive slowing.
+
+Findings support the importance of adequate sleep for tasks requiring mental focus 
+and rapid responses.

@@ -1,0 +1,13 @@
+Title: Gut Microbiome Diversity in Patients with Chronic Kidney Disease  
+Journal: Renal Biology International
+
+Abstract:
+Alterations in gut microbiota composition may contribute to the progression of 
+chronic kidney disease (CKD). We analyzed stool samples from 150 CKD patients and 
+80 healthy controls.
+
+CKD patients exhibited significantly reduced microbial diversity and increased 
+levels of uremic toxin-producing bacteria. Supplementation with synbiotics for 
+8 weeks improved microbial balance and reduced serum urea concentration by 9%.
+
+Modulating the gut microbiome may represent a supportive therapy for CKD patients.

@@ -1,0 +1,19 @@
+Patient: F, 72 yrs  
+Condition: Heart Failure with Reduced Ejection Fraction  
+
+Subjective:
+Shortness of breath during exertion. Occasional ankle swelling. Sleep 
+disturbances due to orthopnea.
+
+Objective:
+BP: 118/72  
+Pulse: 92  
+Ejection fraction (echo): 32%  
+Mild peripheral edema
+
+Assessment:
+Stable chronic HFrEF, NYHA Class II.
+
+Plan:
+Continue beta-blocker and ACE inhibitor. Begin low-sodium diet. Monitor daily 
+weights. Follow up in 4 weeks.
